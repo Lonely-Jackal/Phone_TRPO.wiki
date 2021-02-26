@@ -1,1 +1,0 @@
-$this->label->text = "RIGHT"; "dddd"
