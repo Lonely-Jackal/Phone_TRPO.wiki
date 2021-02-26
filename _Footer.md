@@ -1,1 +1,1 @@
-'RIGHT'Выравнивание
+$this->label->text = "RIGHT"; "dddd"
